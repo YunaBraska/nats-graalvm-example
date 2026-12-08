@@ -17,7 +17,7 @@
         <project.build.outputTimestamp>1980-01-01T00:00:02Z</project.build.outputTimestamp>
 
         <!-- PRODUCTION -->
-        <nats-server.version>2.15.1</nats-server.version>
+        <nats-server.version>2.15.3</nats-server.version>
         <jnats.version>2.27.0</jnats.version>
 
         <!-- BUILD -->
